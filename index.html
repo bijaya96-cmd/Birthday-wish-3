@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bhaii ❤️</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #16002b, #450b68, #8e247e);
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px 22px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 40px rgba(255,100,200,0.25);
+    position: relative;
+    z-index: 2;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.cake {
+    font-size: 75px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 52px);
+    margin: 18px 0;
+    background: linear-gradient(90deg, #ffb6d9, #fff, #ffda8b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 5px #ff80c0); }
+    to { filter: drop-shadow(0 0 18px #ff4fa3); }
+}
+
+.subtitle {
+    font-size: 19px;
+    color: #ffd4f0;
+    margin-bottom: 22px;
+}
+
+/* Birthday Photo */
+
+.photo-frame {
+    width: min(100%, 380px);
+    margin: 0 auto 25px;
+    padding: 9px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #ffd2eb, #fff0b8, #ff82c4);
+    box-shadow: 0 0 30px rgba(255,105,180,0.4);
+    animation: photoGlow 3s infinite alternate;
+}
+
+@keyframes photoGlow {
+    from { box-shadow: 0 0 15px #ff80c0; }
+    to { box-shadow: 0 0 35px #ff4fa3; }
+}
+
+.photo-frame img {
+    display: block;
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 17px;
+}
+
+.caption {
+    color: #ffe4f3;
+    margin-top: -12px;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #fff0fa;
+    margin: 20px 0;
+}
+
+.highlight {
+    color: #ffb6df;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #ff4fa3, #ff8c69);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(255,80,160,0.4);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+#surprise {
+    display: none;
+    margin-top: 20px;
+    font-size: 19px;
+    color: #ffe0f1;
+    line-height: 1.8;
+    animation: appear 1s ease;
+}
+
+.signature {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #ffd2e9;
+    font-style: italic;
+}
+
+.footer {
+    font-size: 13px;
+    margin-top: 25px;
+    color: #eac5e7;
+}
+
+/* Floating Hearts */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: floatUp linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    20% { opacity: 1; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 480px) {
+    .container {
+        padding: 28px 18px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+
+    .cake {
+        font-size: 65px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="cake">🎂</div>
+
+    <h1>Happy Birthday Bhaii ❤️</h1>
+
+    <div class="subtitle">
+        🎉 A Special Day for a Special Person 🎉
+    </div>
+
+    <!-- Birthday Photo -->
+    <div class="photo-frame">
+        <img src="Bhai photo.webp"
+             alt="Birthday photo of Bhaii">
+    </div>
+
+    <div class="caption">
+        A little memory, a lot of love. 💖
+    </div>
+
+    <div class="message">
+
+        Dear <span class="highlight">Bhaii</span>, ❤️
+
+        <br><br>
+
+        Wishing you a day filled with endless happiness,
+        unlimited laughter and beautiful memories.
+
+        <br><br>
+
+        May all your dreams come true and may every
+        new chapter of your life bring success,
+        happiness and countless reasons to smile.
+
+        <br><br>
+
+        Keep shining, keep smiling and always stay
+        the amazing person you are! ✨
+
+        <br><br>
+
+        <span class="highlight">
+            Lots of love and best wishes! ❤️
+        </span>
+
+    </div>
+
+    <button onclick="celebrate()">
+        🎁 Click for a Surprise!
+    </button>
+
+    <div id="surprise">
+        🎊 SURPRISE! 🎊
+        <br>
+        You deserve all the happiness in the world!
+        <br>
+        Happy Birthday Once Again! ❤️🥳
+    </div>
+
+    <div class="signature">
+        With Love,<br>
+        <strong>Chhotu ❤️</strong>
+    </div>
+
+    <div class="footer">
+        Made with ❤️ just for you!
+    </div>
+
+</div>
+
+<script>
+
+// Floating Hearts Animation
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+    heart.className = "heart";
+
+    const hearts = ["❤️", "💖", "💕", "💗", "💘"];
+
+    heart.innerHTML =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 9000);
+}
+
+// Continuous Hearts
+
+setInterval(createHeart, 450);
+
+
+// Birthday Surprise + Confetti
+
+function celebrate() {
+
+    document.getElementById("surprise").style.display = "block";
+
+    if (typeof confetti === "function") {
+
+        let duration = 5 * 1000;
+        let end = Date.now() + duration;
+
+        (function frame() {
+
+            confetti({
+                particleCount: 5,
+                spread: 100,
+                origin: {
+                    x: Math.random(),
+                    y: 0.6
+                }
+            });
+
+            if (Date.now() < end) {
+                requestAnimationFrame(frame);
+            }
+
+        })();
+
+        confetti({
+            particleCount: 120,
+            spread: 110,
+            origin: { y: 0.6 }
+        });
+    }
+
+    // Heart Burst
+
+    for (let i = 0; i < 20; i++) {
+        setTimeout(createHeart, i * 80);
+    }
+}
+
+
+// Initial Birthday Celebration
+
+window.onload = function() {
+
+    if (typeof confetti === "function") {
+
+        setTimeout(() => {
+
+            confetti({
+                particleCount: 120,
+                spread: 100,
+                origin: { y: 0.6 }
+            });
+
+        }, 500);
+    }
+};
+
+</script>
+
+</body>
+</html>
